@@ -127,6 +127,7 @@ function compute() {
   const current = parseFloat(currentValue); // convertir segundo número
   let result = null; // resultado temporal
   let symbol = ''; // símbolo para historial
+  // OPERACIONES DE LA CALCULADORA
   switch (operator) {
     case 'add':
       result = prev + current;
